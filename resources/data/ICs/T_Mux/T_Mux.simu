@@ -1,0 +1,131 @@
+<circuit type="simulide_0.4" Speed_sps="1000000" animate="1" Simu_Step_nS="1000" reactStep="50" noLinAcc="5" Speed_per="100">
+
+Unique  Id: Package-1: 
+Circuit Id: Package-122
+<item Width="4" hflip="1" Package_File="T_Mux_LS.package" boardRot="-1e+06" valLabelx="0" Background="" boardPos="-1e+06,-1e+06" rotation="0" objectName="Package-1" labelrot="0" y="84" circRot="nan" x="-188" labely="-20" Height="6" mainComp="false" Logic_Symbol="true" Show_id="true" labelx="0" vflip="1" valLabRot="0" valLabely="0" SubcType="0" id="Package-122" Name="T_Mux" itemtype="Package" circPos="0,0"/>
+
+Unique  Id: Package-2: 
+Circuit Id: Package-121
+<item Width="4" hflip="1" Package_File="T_Mux.package" boardRot="-1e+06" valLabelx="0" Background="" boardPos="-1e+06,-1e+06" rotation="0" objectName="Package-2" labelrot="0" y="84" circRot="0" x="-284" labely="-20" Height="5" mainComp="false" Logic_Symbol="false" Show_id="true" labelx="0" vflip="1" valLabRot="0" valLabely="0" SubcType="0" id="Package-121" Name="T_Mux" itemtype="Package" circPos="0,0"/>
+
+Unique  Id: Node-3: 
+Circuit Id: Node-119
+<item hflip="1" boardRot="-1e+06" valLabelx="0" boardPos="-1e+06,-1e+06" rotation="0" objectName="Node-3" labelrot="0" y="-16" circRot="7.4590316e-317" x="-212" labely="-24" mainComp="false" Show_id="false" labelx="-16" vflip="1" valLabRot="0" valLabely="0" id="Node-119" itemtype="Node" circPos="0,0"/>
+
+Unique  Id: Tunnel-4: 
+Circuit Id: S
+<item hflip="1" Rotated="false" boardRot="-1e+06" valLabelx="-16" Uid="" boardPos="-1e+06,-1e+06" rotation="0" objectName="Tunnel-4" labelrot="0" y="-16" circRot="5.11400985794e-312" x="-252" labely="-6" mainComp="false" Show_id="true" labelx="-48" vflip="1" valLabRot="0" valLabely="8" id="S" Name="S" itemtype="Tunnel" circPos="0,0"/>
+
+Unique  Id: Tunnel-5: 
+Circuit Id: Q
+<item hflip="1" Rotated="false" boardRot="-1e+06" valLabelx="16" Uid="" boardPos="-1e+06,-1e+06" rotation="0" objectName="Tunnel-5" labelrot="0" y="-72" circRot="1.0631198915093e-311" x="-48" labely="-16" mainComp="false" Show_id="true" labelx="16" vflip="1" valLabRot="45" valLabely="0" id="Q" Name="Q" itemtype="Tunnel" circPos="0,0"/>
+
+Unique  Id: MuxAnalog-6: 
+Circuit Id: MuxAnalog-99
+<item Impedance="1" hflip="1" boardRot="-1e+06" valLabelx="0" boardPos="-1e+06,-1e+06" rotation="0" Address_Bits="2" objectName="MuxAnalog-6" labelrot="0" y="-36" circRot="8.339101e-317" x="-8" labely="-16" mainComp="false" Show_id="false" labelx="-16" vflip="1" valLabRot="0" valLabely="0" id="MuxAnalog-99" itemtype="MuxAnalog" circPos="0,0"/>
+
+Unique  Id: Node-7: 
+Circuit Id: Node-90
+<item hflip="1" boardRot="-1e+06" valLabelx="0" boardPos="-1e+06,-1e+06" rotation="0" objectName="Node-7" labelrot="0" y="4" circRot="6.95334813526113e-310" x="-156" labely="-24" mainComp="false" Show_id="false" labelx="-16" vflip="1" valLabRot="0" valLabely="0" id="Node-90" itemtype="Node" circPos="0,0"/>
+
+Unique  Id: Diode-8: 
+Circuit Id: Diode-88
+<item hflip="-1" Threshold="6" Zener_Volt="0" boardRot="-1e+06" valLabelx="0" boardPos="-1e+06,-1e+06" rotation="0" objectName="Diode-8" labelrot="0" y="4" circRot="nan" x="-180" labely="-24" mainComp="false" Show_id="false" labelx="-16" vflip="1" valLabRot="0" valLabely="0" id="Diode-88" itemtype="Diode" circPos="0,0"/>
+
+Unique  Id: Buffer-9: 
+Circuit Id: Buffer-62
+<item Tristate="false" hflip="1" Input_High_V="2.5" Input_Low_V="2.5" boardRot="-1e+06" valLabelx="0" Inverted="true" Out_High_V="5" Open_Collector="false" boardPos="-1e+06,-1e+06" rotation="0" Input_Imped="1e+14" Out_Low_V="0" objectName="Buffer-9" labelrot="0" y="4" circRot="6.9533481350382e-310" x="-124" labely="-24" mainComp="false" Show_id="false" labelx="-16" vflip="1" valLabRot="0" valLabely="0" id="Buffer-62" Out_Imped="40" itemtype="Buffer" circPos="0,0"/>
+
+Unique  Id: Diode-10: 
+Circuit Id: Diode-68
+<item hflip="1" Threshold="0.7" Zener_Volt="0" boardRot="-1e+06" valLabelx="0" boardPos="-1e+06,-1e+06" rotation="0" objectName="Diode-10" labelrot="0" y="-36" circRot="nan" x="-196" labely="-24" mainComp="false" Show_id="false" labelx="-16" vflip="1" valLabRot="0" valLabely="0" id="Diode-68" itemtype="Diode" circPos="0,0"/>
+
+Unique  Id: Buffer-11: 
+Circuit Id: Buffer-62
+<item Tristate="false" hflip="1" Input_High_V="2.5" Input_Low_V="2.5" boardRot="-1e+06" valLabelx="0" Inverted="true" Out_High_V="5" Open_Collector="false" boardPos="-1e+06,-1e+06" rotation="0" Input_Imped="1e+14" Out_Low_V="0" objectName="Buffer-11" labelrot="0" y="-36" circRot="6.9533481350382e-310" x="-124" labely="-24" mainComp="false" Show_id="false" labelx="-16" vflip="1" valLabRot="0" valLabely="0" id="Buffer-62" Out_Imped="40" itemtype="Buffer" circPos="0,0"/>
+
+Unique  Id: Ground-12: 
+Circuit Id: Ground-3
+<item hflip="1" boardRot="-1e+06" valLabelx="0" boardPos="-1e+06,-1e+06" rotation="0" objectName="Ground-12" labelrot="0" y="60" circRot="5.58084893218e-312" x="-32" labely="8" mainComp="false" Show_id="false" labelx="-16" vflip="1" valLabRot="0" valLabely="0" id="Ground-3" itemtype="Ground" circPos="0,0"/>
+
+Unique  Id: Rail-13: 
+Circuit Id: Rail-7
+<item Unit=" V" hflip="1" boardRot="-1e+06" valLabelx="-16" boardPos="-1e+06,-1e+06" rotation="0" Voltage="5" Show_Volt="true" objectName="Rail-13" labelrot="0" y="-100" circRot="8.61530291332e-312" x="-172" labely="-24" mainComp="false" Show_id="false" labelx="-16" vflip="1" valLabRot="0" valLabely="8" id="Rail-7" itemtype="Rail" circPos="0,0"/>
+
+Unique  Id: Resistor-14: 
+Circuit Id: Resistor-5
+<item Unit=" kΩ" hflip="1" boardRot="-1e+06" Resistance="1" valLabelx="-16" boardPos="-1e+06,-1e+06" rotation="90" objectName="Resistor-14" labelrot="0" y="-64" circRot="8.615302913256e-312" x="-156" labely="-20" mainComp="false" Show_id="false" labelx="-12" vflip="1" Show_res="true" valLabRot="0" valLabely="6" id="Resistor-5" itemtype="Resistor" circPos="0,0"/>
+
+Unique  Id: Tunnel-15: 
+Circuit Id: P
+<item hflip="-1" Rotated="false" boardRot="-1e+06" valLabelx="-16" Uid="" boardPos="-1e+06,-1e+06" rotation="0" objectName="Tunnel-15" labelrot="0" y="-48" circRot="1.52731185e-316" x="60" labely="-6" mainComp="false" Show_id="true" labelx="-48" vflip="1" valLabRot="0" valLabely="8" id="P" Name="P" itemtype="Tunnel" circPos="0,0"/>
+
+Unique  Id: Tunnel-16: 
+Circuit Id: 0
+<item hflip="-1" Rotated="false" boardRot="-1e+06" valLabelx="-16" Uid="" boardPos="-1e+06,-1e+06" rotation="0" objectName="Tunnel-16" labelrot="0" y="-28" circRot="0" x="60" labely="-6" mainComp="false" Show_id="true" labelx="-48" vflip="1" valLabRot="0" valLabely="8" id="0" Name="0" itemtype="Tunnel" circPos="0,0"/>
+
+Unique  Id: Tunnel-17: 
+Circuit Id: N
+<item hflip="-1" Rotated="false" boardRot="-1e+06" valLabelx="-16" Uid="" boardPos="-1e+06,-1e+06" rotation="0" objectName="Tunnel-17" labelrot="0" y="-4" circRot="3.95e-322" x="60" labely="-6" mainComp="false" Show_id="true" labelx="-48" vflip="1" valLabRot="0" valLabely="8" id="N" Name="N" itemtype="Tunnel" circPos="0,0"/>
+
+Unique  Id: Connector-18: 
+Circuit Id: Connector-69
+<item hflip="1" startpinid="Diode-10-rPin" endpinid="Buffer-11-in0" enodeid="Circ_eNode-19" boardRot="-1e+06" valLabelx="0" pointList="-180,-36,-140,-36" boardPos="-1e+06,-1e+06" rotation="0" objectName="Connector-18" labelrot="0" y="-36" circRot="5.969333e-317" x="-180" labely="-24" mainComp="false" Show_id="false" labelx="-16" vflip="1" valLabRot="0" valLabely="0" id="Connector-69" itemtype="Connector" circPos="0,0"/>
+
+Unique  Id: Connector-20: 
+Circuit Id: Connector-91
+<item hflip="1" startpinid="Node-7-2" endpinid="Buffer-9-in0" enodeid="Circ_eNode-21" boardRot="-1e+06" valLabelx="0" pointList="-156,4,-140,4" boardPos="-1e+06,-1e+06" rotation="0" objectName="Connector-20" labelrot="0" y="4" circRot="0" x="-156" labely="-24" mainComp="false" Show_id="false" labelx="-16" vflip="1" valLabRot="0" valLabely="0" id="Connector-91" itemtype="Connector" circPos="0,0"/>
+
+Unique  Id: Connector-22: 
+Circuit Id: Connector-92
+<item hflip="1" startpinid="Diode-8-rPin" endpinid="Node-3-0" enodeid="Circ_eNode-23" boardRot="-1e+06" valLabelx="0" pointList="-196,4,-212,4,-212,-16" boardPos="-1e+06,-1e+06" rotation="0" objectName="Connector-22" labelrot="0" y="4" circRot="6.953461907624553e-309" x="-196" labely="-24" mainComp="false" Show_id="false" labelx="-16" vflip="1" valLabRot="0" valLabely="0" id="Connector-92" itemtype="Connector" circPos="0,0"/>
+
+Unique  Id: Connector-24: 
+Circuit Id: Connector-89
+<item hflip="1" startpinid="Diode-8-lPin" endpinid="Node-7-1" enodeid="Circ_eNode-21" boardRot="-1e+06" valLabelx="0" pointList="-164,4,-156,4" boardPos="-1e+06,-1e+06" rotation="0" objectName="Connector-24" labelrot="0" y="4" circRot="8.5030753e-317" x="-164" labely="-24" mainComp="false" Show_id="false" labelx="-16" vflip="1" valLabRot="0" valLabely="0" id="Connector-89" itemtype="Connector" circPos="0,0"/>
+
+Unique  Id: Connector-25: 
+Circuit Id: Connector-108
+<item hflip="1" startpinid="Tunnel-5-pin" endpinid="MuxAnalog-6-PinInput" enodeid="Circ_eNode-26" boardRot="-1e+06" valLabelx="0" pointList="-48,-72,-48,-28,-32,-28" boardPos="-1e+06,-1e+06" rotation="0" objectName="Connector-25" labelrot="0" y="-72" circRot="0" x="-48" labely="-24" mainComp="false" Show_id="false" labelx="-16" vflip="1" valLabRot="0" valLabely="0" id="Connector-108" itemtype="Connector" circPos="0,0"/>
+
+Unique  Id: Connector-27: 
+Circuit Id: Connector-118
+<item hflip="1" startpinid="Tunnel-4-pin" endpinid="Node-3-1" enodeid="Circ_eNode-23" boardRot="-1e+06" valLabelx="0" pointList="-252,-16,-212,-16" boardPos="-1e+06,-1e+06" rotation="0" objectName="Connector-27" labelrot="0" y="-16" circRot="1.20946005e-316" x="-252" labely="-24" mainComp="false" Show_id="false" labelx="-16" vflip="1" valLabRot="0" valLabely="0" id="Connector-118" itemtype="Connector" circPos="0,0"/>
+
+Unique  Id: Connector-28: 
+Circuit Id: Connector-70
+<item hflip="1" startpinid="Diode-10-lPin" endpinid="Node-3-2" enodeid="Circ_eNode-23" boardRot="-1e+06" valLabelx="0" pointList="-212,-36,-212,-16" boardPos="-1e+06,-1e+06" rotation="0" objectName="Connector-28" labelrot="0" y="-36" circRot="8.396104e-317" x="-212" labely="-24" mainComp="false" Show_id="false" labelx="-16" vflip="1" valLabRot="0" valLabely="0" id="Connector-70" itemtype="Connector" circPos="0,0"/>
+
+Unique  Id: Connector-29: 
+Circuit Id: Connector-28
+<item hflip="1" startpinid="Resistor-14-rPin" endpinid="Node-7-0" enodeid="Circ_eNode-21" boardRot="-1e+06" valLabelx="0" pointList="-156,-48,-156,4" boardPos="-1e+06,-1e+06" rotation="0" objectName="Connector-29" labelrot="0" y="-48" circRot="0" x="-156" labely="-24" mainComp="false" Show_id="false" labelx="-16" vflip="1" valLabRot="0" valLabely="0" id="Connector-28" itemtype="Connector" circPos="0,0"/>
+
+Unique  Id: Connector-30: 
+Circuit Id: Connector-34
+<item hflip="1" startpinid="Rail-13-outnod" endpinid="Resistor-14-lPin" enodeid="Circ_eNode-31" boardRot="-1e+06" valLabelx="0" pointList="-156,-100,-156,-80" boardPos="-1e+06,-1e+06" rotation="0" objectName="Connector-30" labelrot="0" y="-100" circRot="1.3145324e-316" x="-156" labely="-24" mainComp="false" Show_id="false" labelx="-16" vflip="1" valLabRot="0" valLabely="0" id="Connector-34" itemtype="Connector" circPos="0,0"/>
+
+Unique  Id: Connector-32: 
+Circuit Id: Connector-106
+<item hflip="1" startpinid="MuxAnalog-6-pinAddr0" endpinid="Buffer-11-out" enodeid="Circ_eNode-33" boardRot="-1e+06" valLabelx="0" pointList="-32,-12,-56,-12,-56,-36,-108,-36" boardPos="-1e+06,-1e+06" rotation="0" objectName="Connector-32" labelrot="0" y="-12" circRot="3.59313075e-316" x="-32" labely="-24" mainComp="false" Show_id="false" labelx="-16" vflip="1" valLabRot="0" valLabely="0" id="Connector-106" itemtype="Connector" circPos="0,0"/>
+
+Unique  Id: Connector-34: 
+Circuit Id: Connector-103
+<item hflip="1" startpinid="MuxAnalog-6-pinAddr1" endpinid="Buffer-9-out" enodeid="Circ_eNode-35" boardRot="-1e+06" valLabelx="0" pointList="-32,-4,-52,-4,-52,4,-108,4" boardPos="-1e+06,-1e+06" rotation="0" objectName="Connector-34" labelrot="0" y="-4" circRot="1.1126102664850063e-306" x="-32" labely="-24" mainComp="false" Show_id="false" labelx="-16" vflip="1" valLabRot="0" valLabely="0" id="Connector-103" itemtype="Connector" circPos="0,0"/>
+
+Unique  Id: Connector-36: 
+Circuit Id: Connector-56
+<item hflip="1" startpinid="Tunnel-15-pin" endpinid="MuxAnalog-6-pinY0" enodeid="Circ_eNode-37" boardRot="-1e+06" valLabelx="0" pointList="60,-48,16,-48,16,-28" boardPos="-1e+06,-1e+06" rotation="0" objectName="Connector-36" labelrot="0" y="-48" circRot="4.243991588e-314" x="60" labely="-24" mainComp="false" Show_id="false" labelx="-16" vflip="1" valLabRot="0" valLabely="0" id="Connector-56" itemtype="Connector" circPos="0,0"/>
+
+Unique  Id: Connector-39: 
+Circuit Id: Connector-25
+<item hflip="1" startpinid="Ground-12-Gnd" endpinid="MuxAnalog-6-PinEnable" enodeid="Circ_eNode-40" boardRot="-1e+06" valLabelx="0" pointList="-32,44,-32,12" boardPos="-1e+06,-1e+06" rotation="0" objectName="Connector-39" labelrot="0" y="44" circRot="6.37e-322" x="-32" labely="-24" mainComp="false" Show_id="false" labelx="-16" vflip="1" valLabRot="0" valLabely="0" id="Connector-25" itemtype="Connector" circPos="0,0"/>
+
+Unique  Id: Connector-41: 
+Circuit Id: Connector-62
+<item hflip="1" startpinid="Tunnel-17-pin" endpinid="MuxAnalog-6-pinY3" enodeid="Circ_eNode-42" boardRot="-1e+06" valLabelx="0" pointList="60,-4,16,-4" boardPos="-1e+06,-1e+06" rotation="0" objectName="Connector-41" labelrot="0" y="-4" circRot="0" x="60" labely="-24" mainComp="false" Show_id="false" labelx="-16" vflip="1" valLabRot="0" valLabely="0" id="Connector-62" itemtype="Connector" circPos="0,0"/>
+
+Unique  Id: Connector-43: 
+Circuit Id: Connector-43
+<item hflip="1" startpinid="MuxAnalog-6-pinY1" endpinid="Tunnel-16-pin" enodeid="enode-43" boardRot="-1e+06" valLabelx="0" pointList="16,-20,44,-20,44,-28,60,-28" boardPos="-1e+06,-1e+06" rotation="0" objectName="Connector-43" labelrot="0" y="-20" circRot="6.9533558071599e-310" x="16" labely="-24" mainComp="false" Show_id="false" labelx="-16" vflip="1" valLabRot="0" valLabely="0" id="Connector-43" itemtype="Connector" circPos="0,0"/>
+ 
+</circuit>
